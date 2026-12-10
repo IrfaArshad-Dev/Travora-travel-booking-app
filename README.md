@@ -145,3 +145,8 @@ Make sure your Firestore security rules only let a signed-in user read and write
 ## 📄 License
 
 Released under the MIT License. See [LICENSE](LICENSE).
+
+## 🎓 About this repo
+
+
+Built as a final semester project.
